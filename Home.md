@@ -6,7 +6,7 @@ C0 is a small safe subset of the C programming language, augmented with contract
 
 C0 makes it easy to jump to C
 
-* [[From C0 to C - Basics]]
+* [[From C0 to C Basics]]
 * [[From C0 to C]]
 
 ## References
