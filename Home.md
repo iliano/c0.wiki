@@ -10,8 +10,8 @@ C0 makes it easy to jump to C
 * [[From C0 to C]]
 
 ## References
-* [Language reference](https://c0.cs.cmu.edu/docs/c0-reference.pdf)
-* [Library reference](https://c0.cs.cmu.edu/docs/c0-libraries.pdf)
+* [Language reference](https://github.com/iliano/c0/blob/main/c0-reference.pdf)
+* [Library reference](https://github.com/iliano/c0/blob/main/c0-libraries.pdf)
 
 ## Getting C0
 * [[Downloads]]
